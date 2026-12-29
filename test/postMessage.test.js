@@ -1,6 +1,6 @@
 import { ifError, rejects } from 'assert'
 import nock from 'nock'
-import postMessage from '../lib/post-message.js'
+import postMessage from '../lib/postMessage.js'
 import SemanticReleaseError from '@semantic-release/error'
 import { describe, it, beforeEach } from 'mocha'
 

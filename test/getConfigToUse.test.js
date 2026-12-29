@@ -1,5 +1,5 @@
 import { deepEqual } from 'assert'
-import getConfigToUse from '../lib/get-config-to-use.js'
+import getConfigToUse from '../lib/getConfigToUse.js'
 import { getContext } from './testUtils.js'
 import { describe, it } from 'mocha'
 
