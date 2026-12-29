@@ -1,7 +1,7 @@
 import SemanticReleaseError from '@semantic-release/error'
 import { throws } from 'assert'
 import { describe, it, beforeEach } from 'mocha'
-import verifyConditions from '../lib/verifyConditions.js'
+import verifyConditions from '../lib/verify-conditions.js'
 import { getContext } from './testUtils.js'
 
 describe('test verifyConditions', () => {

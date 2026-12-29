@@ -9,7 +9,7 @@
  */
 import fail from './lib/fail.js';
 import success from './lib/success.js';
-import verifyConditions from './lib/verifyConditions.js';
+import verifyConditions from './lib/verify-conditions.js';
 
 export default {
   fail,

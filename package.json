@@ -20,9 +20,8 @@
   ],
   "license": "MIT",
   "scripts": {
-    "prebuild": "rimraf dist",
     "lint": "eslint index.js lib --fix --max-warnings=0",
-    "prepublishOnly": "yarn run build",
+    "prepublishOnly": "npm run build",
     "build": "echo 'no build'",
     "test": "nyc --reporter=lcov  mocha"
   },
@@ -33,28 +32,20 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@semantic-release/changelog": "^7.0.0",
-    "@semantic-release/git": "^11.0.1",
-    "@timebyping/eslint-config": "^4.0.0",
-    "conventional-changelog-conventionalcommits": "^9.3.1",
-    "eslint": "^10.0.3",
-    "globals": "^17.4.0",
-    "mocha": "^11.0.0",
-    "nock": "^14.0.11",
+    "@timebyping/eslint-config": "^5.5.23",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "mocha": "^12.0.3",
+    "nock": "^15.0.7",
     "nyc": "^18.0.0",
-    "semantic-release": "^25.0.3",
-    "sinon": "^21.0.2",
-    "typescript": "^5.8.3"
+    "typescript": "^6.0.3"
   },
   "peerDependencies": {
     "semantic-release": ">=24.1.0"
   },
-  "resolutions": {
-    "serialize-javascript": "^7.0.5",
-    "uuid": "^11.1.1"
-  },
   "repository": {
     "type": "git",
     "url": "https://github.com/pinginc/semantic-release-slack-bot.git"
-  }
+  },
+  "packageManager": "pnpm@12.31.0+sha512.90cdfee8c65ef9820815252693b0ca14d16bb15283fb5729d82b37dc33c46f69a0dc2539c0cca8a7f737a5a1e20a351d630611ce0809504f824daa7e36f4b9d0"
 }
